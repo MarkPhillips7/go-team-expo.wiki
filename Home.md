@@ -2,10 +2,9 @@ Welcome to the go-team-expo wiki!
 
 To Do List:
 - [x] Select player on bench, that player gets highlighted and new button options
-- [ ] Select player on bench, that player and pending substitute get highlighted
+- [x] Select player on bench, that player and pending substitute get highlighted
 - [x] Select player on bench and another player and create substitution
-- [ ] Select player on bench and another player and change substitution
-- [ ] Select player with pending substitution and remove substitution
+- [x] Select player with pending substitution and remove substitution
 - [ ] Allow field player to be removed from lineup (subbed out and not replaced)
 - [ ] Fix bug where calling setState on unmounted SoccerField
 - [ ] Fix bug where ending half seems to complete planned substitution
