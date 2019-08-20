@@ -10,6 +10,8 @@ To Do List:
 - [ ] Add support for entire lineup change
 - [ ] Fix bug where calling setState on unmounted SoccerField
 - [x] Fix bug where ending half seems to complete planned substitution
+- [ ] Add authentication
+- [ ] Add authorization
 - [ ] Take a look at clientState and start using graphql for state management
 - [x] Start game triggers saving of actual substitutions based on planned ones
 - [ ] Switch UI components to https://github.com/react-native-training/react-native-elements
