@@ -6,9 +6,10 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [ ] Select player with pending substitution and sub now (partial substitution)
-- [ ] Allow field player to be removed from lineup (subbed out and not replaced)
+- [ ] Add support for removing field player from lineup (subbed out and not replaced)
+- [ ] Add support for entire lineup change
 - [ ] Fix bug where calling setState on unmounted SoccerField
-- [ ] Fix bug where ending half seems to complete planned substitution
+- [x] Fix bug where ending half seems to complete planned substitution
 - [ ] Take a look at clientState and start using graphql for state management
-- [ ] Start game triggers saving of actual substitutions based on planned ones
+- [x] Start game triggers saving of actual substitutions based on planned ones
 - [ ] Switch UI components to https://github.com/react-native-training/react-native-elements
