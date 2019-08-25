@@ -8,7 +8,7 @@ To Do List:
 - [x] Select player with pending substitution and sub now (partial substitution)
 - [ ] Add support for removing field player from lineup (subbed out and not replaced)
 - [ ] Add support for entire lineup change
-- [ ] Fix bug where calling setState on unmounted SoccerField
+- [x] Fix bug where calling setState on unmounted SoccerField
 - [x] Fix bug where ending half seems to complete planned substitution
 - [ ] Add authentication
 - [ ] Add authorization
