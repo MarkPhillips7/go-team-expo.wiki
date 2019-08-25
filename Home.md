@@ -6,6 +6,7 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
+- [ ] Add support for selecting and subbing multiple pending substitutions
 - [ ] Add support for removing field player from lineup (subbed out and not replaced)
 - [ ] Add support for entire lineup change
 - [x] Fix bug where calling setState on unmounted SoccerField
