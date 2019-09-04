@@ -8,7 +8,7 @@ To Do List:
 - [x] Select player with pending substitution and sub now (partial substitution)
 - [ ] Add support for selecting and subbing multiple pending substitutions
 - [ ] Add support for removing field player from lineup (subbed out and not replaced)
-- [ ] Add title bar with game time, name (and score)
+- [x] Add title bar with game time, current half, (name, and score)
 - [ ] Fix issue where have to refresh data when it should be able to optimistically update state
 - [ ] Add support for entire lineup change
 - [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
