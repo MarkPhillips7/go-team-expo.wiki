@@ -6,14 +6,21 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
-- [ ] Select and sub multiple pending substitutions
+- [ ] Select and sub multiple pending substitutions (indicate sub groupings somehow)
 - [ ] Remove field player from lineup (subbed out and not replaced)
+- [ ] Adjust pending sub time (a button that adds a minute and a button that subtracts a minute)
+- [ ] Automatically adjust pending sub time after halftime
+- [ ] Consider goalie time in scoring substitution changes (keep goalie in entire half, minutes only count 1/3)
 - [ ] Add notes
+- [ ] Second half starts at 45:00 no matter how long the first half took
 - [x] Title bar with game time, current half, name (and score)
 - [ ] Fix issue where have to refresh data when it should be able to optimistically update state
 - [ ] Entire lineup change
 - [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
+- [ ] Flag captains
 - [ ] Add goals/assists
+- [ ] Audible alarm so many seconds prior to pending subs
+- [ ] If game goes over expected duration and after game ends adjust total minutes of player circles accordingly
 - [ ] Consider entire game (and previous games) in scoring substitution changes 
 - [x] Fix bug where calling setState on unmounted SoccerField
 - [x] Fix bug where ending half seems to complete planned substitution
@@ -21,5 +28,7 @@ To Do List:
 - [ ] Add authorization
 - [ ] Take a look at clientState and start using graphql for state management
 - [ ] Add support for multiuser access (subscriptions)
+- [ ] Capture picture of player
+- [ ] Mode where you see player pictures
 - [x] Start game triggers saving of actual substitutions based on planned ones
 - [ ] Switch UI components to https://github.com/react-native-training/react-native-elements
