@@ -6,14 +6,15 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
-- [ ] Add support for selecting and subbing multiple pending substitutions
-- [ ] Add support for removing field player from lineup (subbed out and not replaced)
-- [ ] Add support for adding notes
-- [x] Add title bar with game time, current half, (name, and score)
+- [ ] Select and sub multiple pending substitutions
+- [ ] Remove field player from lineup (subbed out and not replaced)
+- [ ] Add notes
+- [x] Title bar with game time, current half, name (and score)
 - [ ] Fix issue where have to refresh data when it should be able to optimistically update state
-- [ ] Add support for entire lineup change
+- [ ] Entire lineup change
 - [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
-- [ ] Add support for adding goals/assists
+- [ ] Add goals/assists
+- [ ] Consider entire game (and previous games) in scoring substitution changes 
 - [x] Fix bug where calling setState on unmounted SoccerField
 - [x] Fix bug where ending half seems to complete planned substitution
 - [ ] Add authentication
