@@ -6,8 +6,10 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
+- [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
+- [ ] Entire lineup change
 - [ ] Select and sub multiple pending substitutions (indicate sub groupings somehow)
-- [ ] Remove field player from lineup (subbed out and not replaced)
+- [x] Remove field player from lineup (subbed out and not replaced)
 - [ ] Adjust pending sub time (a button that adds a minute and a button that subtracts a minute)
 - [ ] Automatically adjust pending sub time after halftime
 - [ ] Consider goalie time in scoring substitution changes (keep goalie in entire half, minutes only count 1/3)
@@ -15,8 +17,6 @@ To Do List:
 - [ ] Second half starts at 45:00 no matter how long the first half took
 - [x] Title bar with game time, current half, name (and score)
 - [ ] Fix issue where have to refresh data when it should be able to optimistically update state
-- [ ] Entire lineup change
-- [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
 - [ ] Flag captains
 - [ ] Add goals/assists
 - [ ] Audible alarm so many seconds prior to pending subs
