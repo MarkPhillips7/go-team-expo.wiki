@@ -6,8 +6,8 @@ To Do List:
 - [x] Select player on bench and another player and create substitution
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
-- [ ] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
-- [ ] Entire lineup change
+- [x] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
+- [x] Entire lineup change
 - [ ] Select and sub multiple pending substitutions (indicate sub groupings somehow)
 - [x] Remove field player from lineup (subbed out and not replaced)
 - [ ] Adjust pending sub time (a button that adds a minute and a button that subtracts a minute)
