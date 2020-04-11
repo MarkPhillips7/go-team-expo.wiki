@@ -7,7 +7,10 @@ To Do List:
 - [x] Select player with pending substitution and remove substitution
 - [x] Select player with pending substitution and sub now (partial substitution)
 - [x] Add https://docs.expo.io/versions/latest/sdk/keep-awake/
-- [x] Entire lineup change
+- [x] Clear entire lineup
+- [ ] Save lineup
+- [ ] Choose lineup (automatic or saved or none) (absent players ignored)
+- [ ] Make choosing lineup first step for new game rather than automatic formation
 - [ ] Select and sub multiple pending substitutions (indicate sub groupings somehow)
 - [x] Remove field player from lineup (subbed out and not replaced)
 - [ ] Adjust pending sub time (a button that adds a minute and a button that subtracts a minute)
